@@ -45,3 +45,5 @@ if(MSVC)
 else()
     target_compile_options(PhishingDetector PRIVATE -Wall -Wextra -pedantic)
 endif()
+
+
