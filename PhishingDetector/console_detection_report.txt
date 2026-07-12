@@ -50,4 +50,3 @@ Classification: Legitimate
 Detected Indicators:
  - URL does not use HTTPS
 ----------------------------------------
-
